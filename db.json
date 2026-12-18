@@ -1,0 +1,203 @@
+{
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Sara Hassan",
+      "specialty": "Cardiology",
+      "description": "Heart specialist with 12 years of experience in preventive cardiology and blood pressure care.",
+      "days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ],
+      "slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "13:00"
+      ],
+      "rating": 4.9,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Sara+Hassan"
+    },
+    {
+      "id": 2,
+      "name": "Dr. Omar Fathy",
+      "specialty": "Dermatology",
+      "description": "Treats acne, eczema and hair problems. Also offers skin checkups for the whole family.",
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "slots": [
+        "10:00",
+        "11:30",
+        "14:00",
+        "15:30"
+      ],
+      "rating": 4.6,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Omar+Fathy"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Mona Adel",
+      "specialty": "Pediatrics",
+      "description": "Friendly pediatrician who follows child growth, vaccines and common childhood illnesses.",
+      "days": [
+        "Sun",
+        "Mon",
+        "Wed",
+        "Thu"
+      ],
+      "slots": [
+        "08:30",
+        "09:30",
+        "12:00",
+        "16:00"
+      ],
+      "rating": 4.8,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Mona+Adel"
+    },
+    {
+      "id": 4,
+      "name": "Dr. Karim Nabil",
+      "specialty": "Orthopedics",
+      "description": "Focuses on joint pain, sports injuries and recovery plans without rushing to surgery.",
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "slots": [
+        "12:00",
+        "13:00",
+        "17:00",
+        "18:00"
+      ],
+      "rating": 4.5,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Karim+Nabil"
+    },
+    {
+      "id": 5,
+      "name": "Dr. Heba Samir",
+      "specialty": "Dentistry",
+      "description": "General dentist: cleaning, fillings, whitening and gentle care for anxious patients.",
+      "days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ],
+      "slots": [
+        "09:00",
+        "10:30",
+        "12:00",
+        "15:00"
+      ],
+      "rating": 4.7,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Heba+Samir"
+    },
+    {
+      "id": 6,
+      "name": "Dr. Youssef Ragab",
+      "specialty": "Neurology",
+      "description": "Helps with migraines, sleep problems and numbness. Takes time to explain each result.",
+      "days": [
+        "Sun",
+        "Wed"
+      ],
+      "slots": [
+        "11:00",
+        "12:30",
+        "14:30",
+        "16:30"
+      ],
+      "rating": 4.4,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Youssef+Ragab"
+    },
+    {
+      "id": 7,
+      "name": "Dr. Dina Mostafa",
+      "specialty": "Gynecology",
+      "description": "Women's health, pregnancy follow-up and routine checkups in a calm environment.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Thu"
+      ],
+      "slots": [
+        "09:30",
+        "11:00",
+        "13:30",
+        "15:00"
+      ],
+      "rating": 4.9,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Dina+Mostafa"
+    },
+    {
+      "id": 8,
+      "name": "Dr. Tarek Zaki",
+      "specialty": "Ophthalmology",
+      "description": "Eye exams, glasses prescriptions and treatment for dry eyes and eye strain.",
+      "days": [
+        "Sat",
+        "Tue"
+      ],
+      "slots": [
+        "10:00",
+        "11:00",
+        "12:00",
+        "14:00"
+      ],
+      "rating": 4.3,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Tarek+Zaki"
+    },
+    {
+      "id": 9,
+      "name": "Dr. Laila Ibrahim",
+      "specialty": "Cardiology",
+      "description": "Specialises in heart rhythm problems and follow-up after heart procedures.",
+      "days": [
+        "Mon",
+        "Thu"
+      ],
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00"
+      ],
+      "rating": 4.6,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Laila+Ibrahim"
+    },
+    {
+      "id": 10,
+      "name": "Dr. Ahmed Selim",
+      "specialty": "Dermatology",
+      "description": "Laser treatments, scar care and cosmetic dermatology for all skin types.",
+      "days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ],
+      "slots": [
+        "13:00",
+        "14:00",
+        "15:00",
+        "17:00"
+      ],
+      "rating": 4.2,
+      "image": "https://ui-avatars.com/api/?size=200&background=0f766e&color=fff&bold=true&name=Ahmed+Selim"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patientName": "Mariam Ali",
+      "contact": "mariam@example.com",
+      "doctorId": "1",
+      "doctorName": "Dr. Sara Hassan",
+      "specialty": "Cardiology",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "note": "First visit, chest tightness when climbing stairs."
+    }
+  ]
+}
